@@ -1,0 +1,61 @@
+.report-container {
+  max-width: 850px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.report-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.report-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.report-section {
+  margin-bottom: 25px;
+}
+
+.report-label {
+  font-weight: 600;
+  font-size: 17px;
+  color: #333;
+}
+
+.report-value {
+  margin-top: 5px;
+  font-size: 16px;
+  color: #444;
+}
+
+.report-divider {
+  margin: 25px 0;
+  height: 1px;
+  background: #e0e0e0;
+}
+
+.download-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.download-btn button {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 22px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.download-btn button:hover {
+  background-color: #1259a8;
+}
